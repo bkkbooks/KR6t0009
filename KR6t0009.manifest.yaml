@@ -1,0 +1,75 @@
+canonical_identifier: bkk:krp/KR6t0009/v1
+canonical_location: https://kanripo.org/bkk/KR6t0009/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0009_001.yaml, hash: 'sha256:28515c3d0bc6a5906d41da9a2f051471fadc6b6075ded9864955988f8178ae88'}
+  - {seq: 2, filename: KR6t0009_002.yaml, hash: 'sha256:41a46601607ad7a75bc7d8c5b3f9b141fb3408da6d4c4949384a5972a773615f'}
+  - {seq: 3, filename: KR6t0009_003.yaml, hash: 'sha256:15d4314cd4d3975de8cd2621993a79434b09f496b9fc1e110e0f5598badbd429'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0009_001.markers.yaml, hash: 'sha256:ffda9204fd880a77780182cdb43d9487292e51f42376cde5a63c041b3a95839c'}
+  - {seq: 2, role: markers, filename: assets/KR6t0009_002.markers.yaml, hash: 'sha256:224e17af60e9f8ea10cb8cf65f1c4ae3c0fad180fd65d696e2e9bfc30c4570b7'}
+  - {seq: 3, role: markers, filename: assets/KR6t0009_003.markers.yaml, hash: 'sha256:dd8d24c2bf926f6ef8385b85ff0e9a1fc4968f587dd4d98d9a36d62e7e9a9174'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 8853
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9600
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9078
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6t0009_T_003-0102b14.h.3
+    span:
+    - body
+    - 0
+    - 9078
+  label: 眞心要決後抄末
+  type: section
+  level: 2
+metadata:
+  title: 眞心要決
+  identifiers:
+    krp: KR6t0009
+    canon: T
+    vol: '71'
+    'no': '2313'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0009.xml
+  edition:
+    short: bkk
+hash: sha256:b785f1b5e80a74be1e8f11cd607cbf1c4d5d6d7b79c8ff80265fb3f30d54a29b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
